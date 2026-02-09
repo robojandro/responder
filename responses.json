@@ -1,0 +1,7 @@
+{
+  "get":[
+    {"message": "Hello World!"},
+    {"message": "Hola mundo!"},
+    {"message": "こんにちは世界"}
+  ]
+}
